@@ -42,7 +42,7 @@ A beautiful, minimal habit tracker with streak counting and visual calendar. Bui
 
 ## How to Use
 
-1. Open `index.html` in any browser
+1. Open [`index.html`](https://milohoffman002.github.io/habit-tracker/) in any browser
 2. Click "+ Add Habit" to create custom habits
 3. Check off habits as you complete them
 4. Use the calendar to view history and edit past days
@@ -87,4 +87,4 @@ Single file, zero dependencies, works offline.
 
 ## License
 
-MIT License
+[MIT License](./LICENSE)
